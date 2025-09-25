@@ -1,0 +1,94 @@
+#invette-survey-form {
+  margin-top: 20px;
+}
+
+.invette-group {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+}
+
+.invette-group h2 {
+  font-size: 18px;
+  margin: 0 0 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.invette-questions {
+  margin-left: 10px;
+}
+
+.group-title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.drag-handle {
+  font-size: 26px;
+  margin-right: 10px;
+}
+
+.question-label {
+  font-size: 18px;
+  border-radius: 0;
+  border: solid 1px #eee;
+  font-weight: bold;
+}
+
+.invette-question {
+  background: #f9f9f9;
+  border: 1px solid #eee;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: grab;
+}
+
+.invette-question:active {
+  cursor: grabbing;
+}
+
+.group-note {
+  width: 100%;
+}
+
+.invette-option {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background: white;
+  margin: 7px;
+}
+
+.invette-option input {
+  border-radius: 0;
+  border-color: #c3c3c3;
+  padding: 6px;
+}
+
+.invette-option input[type="text"] {
+  flex: 1;
+}
+
+.invette-option .remove-option {
+  margin-left: 8px;
+}
+
+.add-question,
+.add-option,
+.remove-question,
+.remove-group {
+  margin-top: 8px;
+}
+
+.sortable-placeholder {
+  border: 2px dashed #0073aa;
+  background: #f0f6fc;
+  height: 40px;
+  margin: 5px 0;
+}

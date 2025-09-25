@@ -1,0 +1,17 @@
+{
+  "name": "invette/invette-survey",
+  "description": "Invette Survey - dynamiczny system ankiet dla WooCommerce i WordPress",
+  "type": "wordpress-plugin",
+  "autoload": {
+    "psr-4": {
+      "Invette\\Survey\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Invette.dev",
+      "email": "wborys@invette.dev"
+    }
+  ],
+  "require": {}
+}
